@@ -1,0 +1,8 @@
+* text=auto
+*.cmd -text
+*.cmd.in -text
+*.lsp -text
+*.dxf -text
+*.xlsx binary
+*.py text eol=lf
+*.md text eol=lf
