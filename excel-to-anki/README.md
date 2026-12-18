@@ -39,3 +39,10 @@ Open the version-specific guide for setup, source and limitations. Installable a
 برای روش راه‌اندازی، سورس و محدودیت‌ها به راهنمای همان نسخه مراجعه کنید. فایل نصب در صورت وجود پس از بررسی در بخش Releases مخزن ارائه می‌شود؛ انتشار آن هنوز تأیید نشده است.
 
 **پیش از استفاده:** فایل‌های اکسل شخصی را بیرون از Git نگه دارید. هش ZIP، اسکریپت و قالب تازه‌یافته با فایل‌های آرشیوی متفاوت است؛ پیش از ادغام اختلاف‌ها را بررسی و هر دو را حفظ کنید.
+
+
+## Modular development | توسعه ماژولار
+
+Development branch: `module/excel-to-anki`. Integration target: `develop`. Existing versions are preserved; readiness is not yet verified.
+
+این ماژول پس از آزمون و بررسی رابط‌ها به نرم‌افزار جامع متصل خواهد شد.
